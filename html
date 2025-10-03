@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Cuts Barbershop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+        }
+        
+        .gold-accent {
+            color: #d4af37;
+        }
+        
+        .gold-bg {
+            background-color: #d4af37;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+    <!-- Navigation -->
+    <nav class="bg-black bg-opacity-90 fixed w-full z-50 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold gold-accent">Classic Cuts</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-yellow-400 transition-colors">Home</a>
+                <a href="#services" class="hover:text-yellow-400 transition-colors">Services</a>
+                <a href="#about" class="hover:text-yellow-400 transition-colors">About</a>
+                <a href="#contact" class="hover:text-yellow-400 transition-colors">Contact</a>
+            </div>
+            <button class="gold-bg text-black px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition-colors">
+                Book Now
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="text-center fade-in px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                Classic <span class="gold-accent">Cuts</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-2xl mx-auto">
+                Where tradition meets style. Experience the finest barbering craftsmanship in the city.
+            </p>
+            <div class="space-x-4">
+                <button class="gold-bg text-black px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-500 transition-colors">
+                    Book Appointment
+                </button>
+                <button class="border-2 border-yellow-400 text-yellow-400 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-400 hover:text-black transition-colors">
+                    View Services
+                </button>
+            </div>
+        </div>
+        
+        <!-- Decorative scissors icon -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-yellow-400 text-4xl animate-bounce">
+            ✂️
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-6 bg-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-16 gold-accent">Our Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-700 p-8 rounded-lg hover-lift">
+                    <div class="text-4xl mb-4 text-center">💇‍♂️</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center gold-accent">Classic Cut</h3>
+                    <p class="text-gray-300 text-center mb-6">Traditional barbering with modern precision. Includes wash, cut, and style.</p>
+                    <div class="text-center">
+                        <span class="text-3xl font-bold gold-accent">$35</span>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-700 p-8 rounded-lg hover-lift">
+                    <div class="text-4xl mb-4 text-center">🪒</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center gold-accent">Hot Shave</h3>
+                    <p class="text-gray-300 text-center mb-6">Luxurious hot towel shave with premium products for the smoothest finish.</p>
+                    <div class="text-center">
+                        <span class="text-3xl font-bold gold-accent">$45</span>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-700 p-8 rounded-lg hover-lift">
+                    <div class="text-4xl mb-4 text-center">👨‍🦲</div>
+                    <h3 class="text-2xl font-bold mb-4 text-center gold-accent">Beard Trim</h3>
+                    <p class="text-gray-300 text-center mb-6">Expert beard shaping and trimming to complement your style perfectly.</p>
+                    <div class="text-center">
+                        <span class="text-3xl font-bold gold-accent">$25</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 bg-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-8 gold-accent">About Classic Cuts</h2>
+                    <p class="text-gray-300 text-lg mb-6">
+                        For over 20 years, Classic Cuts has been the premier destination for gentlemen seeking exceptional barbering services. Our master barbers combine time-honored techniques with contemporary style.
+                    </p>
+                    <p class="text-gray-300 text-lg mb-8">
+                        We believe that a great haircut is more than just a service – it's an experience that leaves you looking sharp and feeling confident.
+                    </p>
+                    <div class="flex space-x-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold gold-accent">20+</div>
+                            <div class="text-gray-400">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold gold-accent">5000+</div>
+                            <div class="text-gray-400">Happy Clients</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold gold-accent">3</div>
+                            <div class="text-gray-400">Master Barbers</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-700 p-8 rounded-lg">
+                    <div class="text-center">
+                        <div class="text-8xl mb-4">🏪</div>
+                        <h3 class="text-2xl font-bold gold-accent mb-4">Visit Our Shop</h3>
+                        <p class="text-gray-300">Experience the classic barbershop atmosphere with modern comfort and style.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-gray-800">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-16 gold-accent">Get In Touch</h2>
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="text-3xl mb-4 gold-accent">📍</div>
+                    <h3 class="text-xl font-bold mb-2">Location</h3>
+                    <p class="text-gray-300">123 Main Street<br>Downtown, City 12345</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="text-3xl mb-4 gold-accent">📞</div>
+                    <h3 class="text-xl font-bold mb-2">Phone</h3>
+                    <p class="text-gray-300">(555) 123-4567</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <div class="text-3xl mb-4 gold-accent">🕒</div>
+                    <h3 class="text-xl font-bold mb-2">Hours</h3>
+                    <p class="text-gray-300">Mon-Sat: 9AM-7PM<br>Sun: 10AM-5PM</p>
+                </div>
+            </div>
+            
+            <div class="bg-gray-700 p-8 rounded-lg">
+                <h3 class="text-2xl font-bold mb-6 gold-accent">Book Your Appointment</h3>
+                <form class="space-y-4">
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name" class="w-full p-4 bg-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        <input type="email" placeholder="Your Email" class="w-full p-4 bg-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="tel" placeholder="Phone Number" class="w-full p-4 bg-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                        <select class="w-full p-4 bg-gray-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-yellow-400">
+                            <option>Select Service</option>
+                            <option>Classic Cut - $35</option>
+                            <option>Hot Shave - $45</option>
+                            <option>Beard Trim - $25</option>
+                        </select>
+                    </div>
+                    <textarea placeholder="Special requests or preferred time..." rows="4" class="w-full p-4 bg-gray-600 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-400"></textarea>
+                    <button type="submit" class="gold-bg text-black px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-500 transition-colors w-full md:w-auto">
+                        Book Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="text-2xl font-bold gold-accent mb-4">Classic Cuts</div>
+            <p class="text-gray-400 mb-4">Where tradition meets style</p>
+            <div class="flex justify-center space-x-6 text-2xl">
+                <span class="hover:text-yellow-400 cursor-pointer">📘</span>
+                <span class="hover:text-yellow-400 cursor-pointer">📷</span>
+                <span class="hover:text-yellow-400 cursor-pointer">🐦</span>
+            </div>
+            <div class="mt-6 pt-6 border-t border-gray-700 text-gray-500">
+                <p>&copy; 2024 Classic Cuts Barbershop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const name = this.querySelector('input[placeholder="Your Name"]').value;
+            const email = this.querySelector('input[placeholder="Your Email"]').value;
+            const phone = this.querySelector('input[placeholder="Phone Number"]').value;
+            const service = this.querySelector('select').value;
+            const message = this.querySelector('textarea').value;
+            
+            // Simple validation
+            if (!name || !email || !phone) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            
+            // Show success message
+            alert(`Thank you, ${name}! Your appointment request has been received. We'll contact you at ${phone} to confirm your ${service} appointment.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-opacity-95');
+            } else {
+                nav.classList.remove('bg-opacity-95');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'988f68a701e966b9',t:'MTc1OTUyNTY0My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
